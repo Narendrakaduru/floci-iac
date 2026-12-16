@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (git-ignored) and adjust as you like.
+# Every value here is already the default, so this file is optional.
+
+aws_region         = "us-east-1"
+floci_endpoint_url = "http://localhost:4566"
+
+project_name  = "floci-lab"
+environment   = "dev"
+instance_name = "lab-ec2-dev"
+instance_type = "t2.micro"
+ami_id        = "ami-ubuntu2404-amd64"
+key_name      = "lab-key"

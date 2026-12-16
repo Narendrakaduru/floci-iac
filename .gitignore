@@ -1,0 +1,30 @@
+# Terraform state (never commit)
+*.tfstate
+*.tfstate.*
+
+# Downloaded providers/modules
+.terraform/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local variable files (keep the .example)
+*.tfvars
+!*.tfvars.example
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Plan files
+*.tfplan
+
+# Generated private keys
+*.pem
+
+# Unrelated local metadata folder
+.sf/
+
+# Temp scratch files
+.tmp/

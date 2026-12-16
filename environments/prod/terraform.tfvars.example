@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (git-ignored) and adjust as you like.
+
+aws_region         = "us-east-1"
+floci_endpoint_url = "http://localhost:4566"
+
+project_name = "floci-lab"
+environment  = "prod"
